@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal homepage of Ziyi Dong, Computer Science student at XJTLU.">
+  <title>Ziyi Dong — Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">ZD</a>
+    <nav class="site-nav">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+      <span class="theme-icon">◐</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Computer Science · Year 2</p>
+      <h1>Hi, I'm <span class="accent">Ziyi Dong</span>.</h1>
+      <p class="lede">
+        I study computer science at Xi'an Jiaotong-Liverpool University. I am interested in
+        how networks move data, how distributed systems split work across machines, and how
+        small experiments can show the difference between two designs.
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">See my work</a>
+        <a class="button ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <p>
+          I am a second-year undergraduate student. Most of my coursework so far has been
+          about the foundations of computing: algorithms, databases, operating systems and,
+          most recently, networking and distributed computing.
+        </p>
+        <p>
+          Outside of class I like writing small programs to understand how things work under
+          the hood — a socket server that streams video, a MapReduce job that counts words,
+          or a Spark model that predicts an outcome. I also enjoy music, photography and
+          badminton.
+        </p>
+      </div>
+      <ul class="skill-list">
+        <li>Python</li>
+        <li>Java</li>
+        <li>SQL / PostgreSQL</li>
+        <li>Hadoop &amp; Spark</li>
+        <li>Socket programming</li>
+        <li>Wireshark</li>
+        <li>Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Coursework projects</h2>
+      <p class="section-note">
+        Five assignments from CSI205TC Networking and Distributed Computing.
+      </p>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Video streaming over TCP and UDP</h3>
+          <p>
+            A Python client and server that stream a 20-second clip as JPEG frames over both
+            transports, with the differences in reliability and overhead captured in Wireshark.
+          </p>
+          <p class="tag">Python · Sockets · Wireshark</p>
+        </article>
+        <article class="card">
+          <h3>This website</h3>
+          <p>
+            A static personal page deployed on GitHub Pages, used as the target of a small
+            network analysis: DNS resolution, latency, route and protocol behaviour.
+          </p>
+          <p class="tag">HTML · CSS · JavaScript</p>
+        </article>
+        <article class="card">
+          <h3>MapReduce in plain Python</h3>
+          <p>
+            The map, shuffle and reduce phases written by hand, without Hadoop or Spark, to
+            show what a framework actually automates.
+          </p>
+          <p class="tag">Python · Algorithms</p>
+        </article>
+        <article class="card">
+          <h3>Word count with Hadoop and Spark</h3>
+          <p>
+            The same counting job implemented on both engines and measured on an identical
+            100 MB dataset, comparing coding effort and execution time.
+          </p>
+          <p class="tag">Hadoop · Spark · HDFS</p>
+        </article>
+        <article class="card">
+          <h3>Income prediction with Spark MLlib</h3>
+          <p>
+            A binary classifier built on the UCI Adult census dataset, from cleaning and
+            feature encoding to evaluation with ROC, precision and recall.
+          </p>
+          <p class="tag">Spark MLlib · Machine learning</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>
+        The easiest way to reach me is by email, or through my GitHub profile.
+      </p>
+      <ul class="contact-list">
+        <li><span>GitHub</span> <a id="github-link" href="https://github.com/ZiyiDong24" target="_blank" rel="noopener">github.com/ZiyiDong24</a></li>
+        <li><span>Site</span> <a href="https://ziyidong24.github.io" target="_blank" rel="noopener">ziyidong24.github.io</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Ziyi Dong. Built with plain HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
